@@ -25,7 +25,7 @@ js
 -- callback functions
 -  params, arguments
 -  arrays
--  push pop shift unshift
+-  push pop shift unshift splice
 -- how arrays are made behind the scenes
 -- why we can make negative indexes arrays in js
 -  objects
