@@ -18,3 +18,18 @@ js
 -  if else else-if
 -- truthy vs falsy
 -- switch
+-  loops
+-  for while
+-- foreach forin forof do-while
+-  functions
+-- callback functions
+-  params, arguments
+-  arrays
+-  push pop shift unshift
+-- how arrays are made behind the scenes
+-- why we can make negative indexes arrays in js
+-  objects
+-  props vs methods
+-  updating object props
+-- howto delete object prop
+-- practice questions scenarios
